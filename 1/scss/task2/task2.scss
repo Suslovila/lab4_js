@@ -1,0 +1,26 @@
+.number-list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+
+  li {
+    display: inline-block;
+    padding: 8px 12px;
+    border-radius: 4px;
+    font-family: monospace;
+    font-weight: bold;
+    color: white;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+  }
+}
+
+@for $n from 1 through 100 {
+  .number-list li:nth-child(#{$n}) {
+    $red: $n;
+    $green: 256 - $n;
+    $blue: 0;
+    background-color: rgb($red, $green, $blue);
+  }
+}

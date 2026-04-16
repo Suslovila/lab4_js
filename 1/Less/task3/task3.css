@@ -1,0 +1,68 @@
+body {
+  margin: 0;
+  background-color: #eeeeee;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  width: 760px;
+  margin: 30px auto;
+}
+.container .logo {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+.container .menu {
+  background-color: #e3e3e3;
+  text-align: center;
+  padding: 18px 0;
+  margin-bottom: 15px;
+  box-sizing: border-box;
+}
+.container .menu a {
+  color: #7b5aa6;
+  font-size: 14px;
+  margin: 0 10px;
+  text-decoration: none;
+}
+.container .menu a:hover {
+  text-decoration: underline;
+}
+.container .main-block {
+  background-color: #e3e3e3;
+  text-align: center;
+  padding: 30px 0;
+  margin-bottom: 20px;
+  box-sizing: border-box;
+  height: 160px;
+}
+.container .main-block p {
+  margin: 0;
+  font-size: 16px;
+}
+.container .columns {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+.container .columns .column,
+.container .columns .column2 {
+  width: 240px;
+  height: 130px;
+  background-color: #e3e3e3;
+  text-align: center;
+  padding-top: 20px;
+  box-sizing: border-box;
+  font-size: 16px;
+}
+.container .footer {
+  background-color: #e3e3e3;
+  text-align: center;
+  padding: 20px 0;
+  margin-bottom: 0;
+  box-sizing: border-box;
+  font-size: 14px;
+}
+
+/*# sourceMappingURL=task3.css.map */

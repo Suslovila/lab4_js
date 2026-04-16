@@ -1,0 +1,86 @@
+// ===== МИКСИНЫ =====
+
+// Миксин для блоков с серым фоном и центрированием текста
+@mixin gray-block($padding: 18px 0, $margin-bottom: 15px) {
+  background-color: #e3e3e3;
+  text-align: center;
+  padding: $padding;
+  margin-bottom: $margin-bottom;
+  box-sizing: border-box;
+}
+
+// Миксин для фиксированной ширины колонки
+@mixin column-size($width: 240px, $height: 130px) {
+  width: $width;
+  height: $height;
+  background-color: #e3e3e3;
+  text-align: center;
+  padding-top: 20px;
+  box-sizing: border-box;
+  font-size: 16px;
+}
+
+// ===== ГЛОБАЛЬНЫЕ СТИЛИ =====
+body {
+  margin: 0;
+  background-color: #eeeeee;
+  font-family: Arial, sans-serif;
+}
+
+// ===== КОНТЕЙНЕР =====
+.container {
+  width: 760px;
+  margin: 30px auto;
+
+  // ===== ЛОГОТИП =====
+  .logo {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 20px;
+  }
+
+  // ===== МЕНЮ =====
+  .menu {
+    @include gray-block(18px 0, 15px);
+
+    a {
+      color: #7b5aa6;
+      font-size: 14px;
+      margin: 0 10px;
+      text-decoration: none;
+
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+  }
+
+  // ===== ОСНОВНОЙ БЛОК "ХАРАКТЕРИСТИКА" =====
+  .main-block {
+    @include gray-block(30px 0, 20px);
+    height: 160px;
+
+    p {
+      margin: 0;
+      font-size: 16px;
+    }
+  }
+
+  // ===== КОЛОНКИ =====
+  .columns {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+
+    .column,
+    .column2 {
+      @include column-size;
+    }
+  }
+
+  // ===== ФУТЕР =====
+  .footer {
+    @include gray-block(20px 0, 0);
+    font-size: 14px;
+  }
+}
